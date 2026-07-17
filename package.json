@@ -1,0 +1,8 @@
+{
+  "name": "api-tools-knowledge",
+  "version": "1.0.0",
+  "description": "A collection of knowledge and skills for API tools.",
+  "type": "module",
+  "main": ".opencode/plugins/plugin.js",
+  "keywords": ["opencode-plugin", "skills"]
+}
