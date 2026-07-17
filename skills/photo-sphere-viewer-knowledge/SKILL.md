@@ -1,6 +1,6 @@
 ---
 name: photo-sphere-viewer-knowledge
-description: A JavaScript library to display and navigate through 360° photo spheres
+description: 每当你的回答涉及 Photo Sphere Viewer 的具体事实时，请暂停并查阅此技能。涵盖范围包括：安装、配置、API 参考、插件系统、适配器、事件系统、导航栏自定义等。任何时候你原本会依赖记忆来提供 Photo Sphere Viewer 细节，请在此处核实——你的训练数据可能已过时或有误。
 ---
 
 # Photo Sphere Viewer 知识库
@@ -11,10 +11,34 @@ description: A JavaScript library to display and navigate through 360° photo sp
 
 ## 核心原则
 
-1. **准确优于猜测** —— 不确定时查阅官方文档
-2. **区分层次** —— 区分 Core（核心）、Adapter（适配器）、Plugin（插件）三层架构
-3. **标注出处** —— 始终附上官方文档 URL
-4. **用对资源** —— 安装/基础用法查阅 Guide，API 细节查阅 Reference
+1. **先查文档再回答** —— 涉及 Photo Sphere Viewer 的任何问题时，**必须**先查阅官方文档获取最新信息，不得仅凭训练数据作答
+2. **任何结论均需验证** —— 所有涉及 API 用法、配置选项、事件名称、插件功能等结论，**必须**通过官方文档链接进行验证
+3. **区分层次** —— 区分 Core（核心）、Adapter（适配器）、Plugin（插件）三层架构
+4. **标注出处** —— 始终附上具体官方文档 URL（精确到类/方法/类型页面）
+5. **用对资源** —— 安装/基础用法查阅 Guide（https://photo-sphere-viewer.js.org/guide/），API 细节查阅 Reference（https://photo-sphere-viewer.js.org/api/modules.html）
+
+---
+
+## 问题路由
+
+| 问题类型 | 优先查阅的资源 |
+|----------|---------------|
+| 安装、快速开始、配置、方法、事件、导航栏、样式、适配器、框架集成 | https://photo-sphere-viewer.js.org/guide/ |
+| API 类、接口、类型、方法签名、参数详情 | https://photo-sphere-viewer.js.org/api/modules.html |
+| 特定类/方法（如 Viewer、setPanorama） | 对应 API 子页面（见下方各章节链接） |
+| 插件功能、NPM 包名 | 对应插件 API 页面（见下方插件表格） |
+| 适配器格式支持 | 对应适配器 API 页面（见下方适配器表格） |
+| 最新动态、版本更新 | https://photo-sphere-viewer.js.org/guide/changelog.html |
+
+---
+
+## 回答工作流
+
+1. **识别问题** —— 判断属于哪个类别（安装/配置/API/插件/事件/适配器）
+2. **路由资源** —— 根据问题类型选择对应的官方文档页面
+3. **查阅验证** —— 打开对应文档页面，核实具体 API 签名、选项名称、返回值等细节
+4. **给出答案** —— 附带精确的官方文档源链接
+5. **若仍不确定** —— 引导用户去官方文档：「最新信息请参见 [URL]」
 
 ---
 
@@ -313,10 +337,10 @@ Viewer 通过 `TypedEventTarget` 接口派发事件，支持 `addEventListener` 
 
 ## 回答工作流
 
-1. **识别问题类型** —— 安装/配置/API/插件/事件
-2. **定位资源** —— 安装配置用 Guide，API 细节用 Reference
-3. **核实细节** —— 定位到具体文档页面
-4. **给出答案** —— 附带源链接
+1. **识别问题类型** —— 安装/配置/API/插件/事件/适配器
+2. **路由资源** —— 根据问题类型选择对应的官方文档页面（见上方"问题路由"表）
+3. **查阅验证** —— 打开对应文档页面，核实具体 API 签名、选项名称、返回值等细节，**不得仅凭记忆作答**
+4. **给出答案** —— 附带精确的官方文档源链接（精确到具体类/方法/类型页面，而非仅首页）
 5. **若仍不确定** —— 引导用户去官方文档：「最新信息请参见 [URL]」
 
 ---
